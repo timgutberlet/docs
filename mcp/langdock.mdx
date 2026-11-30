@@ -1,0 +1,69 @@
+---
+title: "HalloFelix in Langdock"
+sidebarTitle: "Langdock"
+description: "HalloFelix als MCP-Integration in Langdock verbinden"
+---
+
+In Langdock fügen Sie HalloFelix als **MCP-Integration** hinzu. Danach können Sie und Ihre Agenten in Langdock auf Ihr HalloFelix-Konto zugreifen.
+
+Sie benötigen dafür nur die Server-URL:
+
+```text Server-URL
+https://app.hallofelix.de/api/mcp
+```
+
+Sie finden die URL auch in HalloFelix unter [Integrationen → KI-Assistenten (MCP)](https://app.hallofelix.de/integrations/mcp).
+
+## Integration hinzufügen
+
+<Steps>
+  <Step title="MCP-Integration anlegen">
+    Öffnen Sie [Langdock](https://app.langdock.com) und legen Sie bei den Integrationen eine neue **MCP**-Integration an.
+  </Step>
+  <Step title="URL eintragen">
+    Tragen Sie als URL `https://app.hallofelix.de/api/mcp` ein.
+  </Step>
+  <Step title="Anmeldung wählen">
+    Wählen Sie als Anmeldung **OAuth 2.0 (Dynamic Client Registration)**. Eine Client-ID oder ein Client-Secret brauchen Sie nicht. Klicken Sie auf **Add connection**.
+  </Step>
+  <Step title="Bei HalloFelix anmelden">
+    Langdock öffnet die Anmeldeseite von HalloFelix. Melden Sie sich an, prüfen Sie das angezeigte Konto und klicken Sie auf **Zugriff erlauben**.
+  </Step>
+  <Step title="Tools auswählen und speichern">
+    Klicken Sie in Langdock auf **List Server Features**. Wählen Sie die Tools aus, die Langdock nutzen darf, und klicken Sie auf **Save**.
+  </Step>
+</Steps>
+
+<Note>
+  Die Freigabe auf der HalloFelix-Seite kann nur ein Administrator des HalloFelix-Kontos erteilen.
+</Note>
+
+<Warning>
+  Langdock fragt bei neu gespeicherten Tools standardmäßig **nicht** nach, bevor es sie ausführt. Schalten Sie in der Integration die Bestätigung für alle Tools ein, die etwas verändern, besonders für Nachrichten an Kunden und für das Löschen.
+</Warning>
+
+<Info>
+  Die Bezeichnungen in Langdock können sich mit Updates leicht ändern. Nutzen Sie eine eigene Langdock-Installation mit eigener Adresse, zeigt HalloFelix bei der Anmeldung einen Hinweis zur Adresse. Prüfen Sie, dass es Ihre Langdock-Adresse ist, und bestätigen Sie ihn.
+</Info>
+
+## Im Chat verwenden
+
+Aktivieren Sie die HalloFelix-Integration im Chat oder in einem Agenten. Fragen Sie dann zum Beispiel:
+
+> *„Welche Telefon-Assistenten habe ich in HalloFelix?“*
+
+Wenn Langdock Ihre Assistenten auflistet, ist alles eingerichtet. Mehr Ideen finden Sie in den [Anwendungsbeispielen](/mcp/anwendungsbeispiele).
+
+## Verbindung trennen
+
+- **In HalloFelix:** Unter [Integrationen → KI-Assistenten (MCP)](https://app.hallofelix.de/integrations/mcp) trennen Sie die Verbindung. Langdock verliert sofort den Zugriff.
+- **In Langdock:** Entfernen Sie die HalloFelix-Integration in den Einstellungen der Integration.
+
+<CardGroup cols={2}>
+  <Card title="Sicherheit" icon="shield" href="/mcp/sicherheit">
+    Wer worauf zugreifen kann
+  </Card>
+  <Card title="Fehlerbehebung" icon="circle-question" href="/mcp/fehlerbehebung">
+    Wenn etwas nicht klappt
+  </Card>
+</CardGroup>
