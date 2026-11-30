@@ -90,6 +90,7 @@
                   "mcp/chatgpt",
                   "mcp/claude",
                   "mcp/claude-code",
+                  "mcp/langdock",
                   "mcp/cursor",
                   "mcp/weitere-tools"
                 ]
